@@ -107,8 +107,16 @@ foundry --version
 # 3) 사용 가능한 모델 목록 확인
 foundry model list
 
-# 4) LLM 실행 (첫 실행 시 다운로드)
-foundry model run phi-4
+# 4) 모델 다운로드 (5)항 실행 시, 자동으로 다운로드 되기에 본 단계는 생략 가능)
+foundry model download phi-4-mini
+
+# 5) 모델 로드 (백그라운드 서버에 올리기)
+foundry model load phi-4-mini
+
+# 4) 대화 시작 (LLM 실행)
+foundry run phi-4-mini
+# 또는
+foundry chat phi-4-mini
 ```
 
 성공 기준:
