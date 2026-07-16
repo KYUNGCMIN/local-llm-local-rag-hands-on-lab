@@ -12,13 +12,23 @@ By the end, you will run a working local RAG chatbot using Foundry Local, Chroma
 
 ## Quick Start (Table of Contents)
 
-- [Prerequisites](#2-prerequisites)  
-- [Install Tools and Environment](#3-folder-setup--core-tool-installation)  
-- [Install and Run Foundry Local](#4-install-foundry-local--verify-model-runtime)  
-- [Set Up Python Environment](#5-create-python-virtual-environment--install-packages)  
-- [Create Project Files](#6-create-project-files)  
-- [Run the Lab End-to-End](#8-runbook-important-follow-in-order)  
-- [Troubleshooting](#10-common-errors-and-fixes)
+- [0. What You Will Build in This Lab](#0-이-문서로-무엇을-하게-되나요)
+- [1. Lab Architecture Overview](#1-전체-실습-아키텍처-쉽게-이해하기)
+- [2. Prerequisites](#2-사전-준비사항)
+- [3. Folder Setup and Core Tool Installation](#3-폴더-준비-및-기본-도구-설치)
+- [4. Install Foundry Local and Verify Model Runtime](#4-foundry-local-설치-및-모델-실행-확인)
+- [5. Create Python Virtual Environment and Install Packages](#5-python-가상환경-및-패키지-설치)
+- [6. Create Project Files](#6-프로젝트-파일-생성)
+- [7. Write the Code](#7-코드-작성)
+- [8. Runbook (Follow in Order)](#8-실행-절차-중요-순서대로)
+- [9. Validation Checklist](#9-결과-확인-체크리스트)
+- [10. Common Errors and Fixes](#10-신입이-가장-많이-겪는-오류와-해결법)
+- [11. Optional Extension Tasks](#11-실습-확장-과제-선택)
+- [12. Security and Operations Notes](#12-운영보안-관점-주의사항)
+- [13. Quick Re-run Commands](#13-빠른-재실행-요약-다음날-복습용)
+- [14. Lab Completion Criteria](#14-완료-기준-hands-on-종료)
+- [Appendix A. Using VS Code](#부록-a-vs-code로-진행하는-방법)
+- [Appendix B. Using Jupyter Notebook](#부록-b-jupyter-notebook-버전으로-바꾸고-싶다면)
 
 > 목표: Azure quota 없이도 **로컬 PC에서 LLM + RAG를 직접 구현**하고, 챗봇 형태로 질의응답까지 완성
 
